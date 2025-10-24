@@ -1,0 +1,76 @@
+# === Rust / Cargo ===
+target/
+/target/
+/Cargo.lock        # Ignore if you’re building a library; keep if it’s an app
+**/*.rs.bk
+
+# === Build Artifacts ===
+debug/
+release/
+*.exe
+*.dll
+*.so
+*.dylib
+*.rlib
+*.a
+*.o
+*.out
+
+# === Logs and Runtime Files ===
+*.log
+*.tmp
+*.swp
+*.swo
+*.pid
+*.seed
+*.bak
+
+# === Environment / Config ===
+.env
+.env.*
+!.env.example
+
+# === IDE / Editor ===
+# VS Code
+.vscode/
+.history/
+*.code-workspace
+
+# JetBrains (CLion, IntelliJ, RustRover)
+.idea/
+*.iml
+
+# Other Editors
+*.kate-swp
+*~
+*.orig
+
+# === OS-specific ===
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# === Docker / Containers ===
+/docker-compose.override.yml
+/.docker/
+*.tar
+
+# === Testing / Coverage ===
+coverage/
+*.profraw
+*.profdata
+tarpaulin-report.html
+
+# === Miscellaneous ===
+node_modules/
+dist/
+build/
